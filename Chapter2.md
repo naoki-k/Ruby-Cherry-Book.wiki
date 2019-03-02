@@ -5,6 +5,7 @@
 - [メソッドの定義](#メソッドの定義)
 - [unless文](#unless文)
 - [case文](#case文)
+- [三項演算子](#三項演算子)
 
 ---
 ---
@@ -52,6 +53,13 @@ when 値2
 else
    # どれにも一致しない場合
 end
+```
+
+<a href="#start-of-content">⬆️</a>
+
+## 三項演算子
+```ruby
+式 ? 真だった場合の処理 : 偽だった場合の処理
 ```
 
 <a href="#start-of-content">⬆️</a>
