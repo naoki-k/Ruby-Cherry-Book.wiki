@@ -3,7 +3,7 @@
 ## 目次
 - [If文](#If文)
 - [メソッドの定義](#メソッドの定義)
-- [License](#license)
+- [unless文](#unless文)
 
 ---
 ---
@@ -29,5 +29,11 @@ end
 returnも使える
 
 
-## License
-...
+## unless文
+```ruby
+unless 条件
+   # 条件が偽の場合
+else
+   # 条件が真の場合
+end
+```
