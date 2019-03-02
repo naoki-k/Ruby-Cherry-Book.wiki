@@ -3,7 +3,7 @@
 
 ### 目次
 - [If文](###If文)
-- [Usage](#usage)
+- [三項演算子](###三項演算子)
 - [License](#license)
 
 ---
@@ -17,7 +17,7 @@ elsif 条件B then
 end
 ```
 
-### Usage
+### 三項演算子
 ...
 
 ### License
