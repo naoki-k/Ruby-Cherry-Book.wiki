@@ -2,7 +2,7 @@
 ## Chapter2
 
 ### 目次
-- [Installation](#installation)
+- [If文](###If文)
 - [Usage](#usage)
 - [License](#license)
 
