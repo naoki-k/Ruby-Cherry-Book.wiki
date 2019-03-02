@@ -17,7 +17,7 @@ elsif 条件B then
    # 条件Bが真だった場合の処理
 end
 ```
-<a href="#start-of-content">Back to Top</a>
+<a href="#start-of-content">目次</a>
 
 ## メソッドの定義
 ```ruby
@@ -29,7 +29,7 @@ end
 
 returnも使える
 
-<a href="#start-of-content">Back to Top</a>
+<a href="#start-of-content">目次</a>
 
 ## unless文
 ```ruby
@@ -40,7 +40,7 @@ else
 end
 ```
 
-<a href="#start-of-content">Back to Top</a>
+<a href="#start-of-content">目次</a>
 
 ## case文
 ```ruby
@@ -54,4 +54,4 @@ else
 end
 ```
 
-<a href="#start-of-content">Back to Top</a>
+<a href="#start-of-content">目次</a>
