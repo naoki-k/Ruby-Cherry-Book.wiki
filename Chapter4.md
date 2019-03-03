@@ -1,8 +1,8 @@
-# 備忘録 『プロを目指す人のためのRuby入門』Chapter3
+# 備忘録 『プロを目指す人のためのRuby入門』Chapter4
 
 ## 目次
-- [ファイルの読み込み](#ファイルの読み込み)
-- [相対パスと絶対パス](#相対パスと絶対パス)
+- [配列](#配列)
+- [ブロック](#ブロック)
 #### Minitest
 - [autorunのインポート](#autorunのインポート)
 - [テストクラスとテストメソッドの定義](#テストクラスとテストメソッドの定義)
@@ -11,49 +11,23 @@
 ---
 ---
 
-## ◇ファイルの読み込み
-> 同じディレクトリか絶対パスで読み込み
+## ◇配列
+> 宣言
 ```ruby
-require ''
+array = []
 ```
-> 相対パスで読み込み
+> 末尾に値を追加
 ```ruby
-require_relative ''
+array << 値
 ```
-<a href="#start-of-content">⬆️</a>
-
-## ◇相対パスと絶対パス
-> [これだけは覚えておきたい！絶対パスと相対パスの違いとは【初心者向け】](https://techacademy.jp/magazine/5801)
-
-<a href="#start-of-content">⬆️</a>
-
-## ◇autorunのインポート
+> 大きさを取得
 ```ruby
-require 'minitest/autorun'
+array.size
+array.length
+```
+> 要素を削除
+```ruby
+array.delete_at(index)
 ```
 <a href="#start-of-content">⬆️</a>
 
-## ◇テストクラスとテストメソッドの定義
-```ruby
-class テストクラス名 < Minitest::Test
-   def テストメソッド名
-      テストコード
-   end
-end
-```
-<a href="#start-of-content">⬆️</a>
-
-## ◇検証用メソッド
-> 結果が想定と一致しているか調べる
-```ruby
-assert_equal 期待する結果，テスト対象となる値や式
-```
-> 結果が真であるか調べる
-```ruby
-assert　テスト対象となる値や式
-```
-> 結果が偽であるか調べる
-```ruby
-refute テスト対象となる値や式
-```
-<a href="#start-of-content">⬆️</a>
