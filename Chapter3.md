@@ -2,7 +2,9 @@
 
 ## 目次
 ### Minitest
-- [assert_equal](#assert_equal)
+- [autorunのインポート](#autorunのインポート)
+- [テストクラス・メソッドの定義](#テストクラス・メソッドの定義)
+- [検証用メソッド](#検証用メソッド)
 
 - [メソッドの定義](#メソッドの定義)
 - [unless文](#unless文)
@@ -13,9 +15,34 @@
 ---
 ---
 
-## assert_equal
+## autorunのインポート
+```ruby
+require 'minitest/autorun'
+```
+<a href="#start-of-content">⬆️</a>
+
+## テストクラス・メソッドの定義
+```ruby
+class テストクラス名 < Minitest::Test
+   def テストメソッド名
+      テストコード
+   end
+end
+```
+<a href="#start-of-content">⬆️</a>
+
+## 検証用メソッド
+> 結果が想定と一致しているか調べる
 ```ruby
 assert_equal 期待する結果，テスト対象となる値や式
+```
+> 結果が真であるか調べる
+```ruby
+assert　テスト対象となる値や式
+```
+> 結果が偽であるか調べる
+```ruby
+refute テスト対象となる値や式
 ```
 <a href="#start-of-content">⬆️</a>
 
