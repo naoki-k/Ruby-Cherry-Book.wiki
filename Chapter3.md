@@ -1,7 +1,9 @@
 # 備忘録 『プロを目指す人のためのRuby入門』Chapter3
 
 ## 目次
-- [If文](#If文)
+### Minitest
+- [assert_equal](#assert_equal)
+
 - [メソッドの定義](#メソッドの定義)
 - [unless文](#unless文)
 - [case文](#case文)
@@ -11,13 +13,9 @@
 ---
 ---
 
-## If文
+## assert_equal
 ```ruby
-if 条件A then
-   # 条件Aが真だった場合の処理
-elsif 条件B then
-   # 条件Bが真だった場合の処理
-end
+assert_equal 期待する結果，テスト対象となる値や式
 ```
 <a href="#start-of-content">⬆️</a>
 
