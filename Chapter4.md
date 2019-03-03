@@ -2,6 +2,7 @@
 
 ## 目次
 - [配列](#配列)
+- [each文](#each文)
 - [ブロック](#ブロック)
 
 ---
@@ -27,3 +28,9 @@ array.delete_at(index)
 ```
 <a href="#start-of-content">⬆️</a>
 
+## ◇each文
+要素を一つずつ取り出す
+```ruby
+array.each
+```
+<a href="#start-of-content">⬆️</a>
