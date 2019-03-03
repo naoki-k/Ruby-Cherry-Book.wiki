@@ -11,7 +11,7 @@
 ---
 ---
 
-## If文
+## ◇If文
 ```ruby
 if 条件A then
    # 条件Aが真だった場合の処理
@@ -21,7 +21,7 @@ end
 ```
 <a href="#start-of-content">⬆️</a>
 
-## メソッドの定義
+## ◇メソッドの定義
 ```ruby
 def メソッド名(引数1,引数2)
    # 処理
@@ -38,7 +38,7 @@ returnも使える
 
 <a href="#start-of-content">⬆️</a>
 
-## unless文
+## ◇unless文
 ```ruby
 unless 条件
    # 条件が偽の場合
@@ -49,7 +49,7 @@ end
 
 <a href="#start-of-content">⬆️</a>
 
-## case文
+## ◇case文
 ```ruby
 case 対象のオブジェクトや式
 when 値1
@@ -63,14 +63,14 @@ end
 
 <a href="#start-of-content">⬆️</a>
 
-## 三項演算子
+## ◇三項演算子
 ```ruby
 式 ? 真だった場合の処理 : 偽だった場合の処理
 ```
 
 <a href="#start-of-content">⬆️</a>
 
-## ライブラリの読み込み
+## ◇ライブラリの読み込み
 ```ruby
 require ライブラリ名
 ```
