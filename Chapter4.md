@@ -31,6 +31,8 @@ array.delete_at(index)
 ## ◇each文
 要素を一つずつ取り出す
 ```ruby
-array.each
+array.each do |ブロック引数|
+   処理
+end
 ```
 <a href="#start-of-content">⬆️</a>
