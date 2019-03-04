@@ -1,5 +1,7 @@
 # 備忘録 『プロを目指す人のためのRuby入門』Chapter2
 
+[⬅️　Home](https://github.com/naoki-k/Ruby-Cherry-Book/wiki/)
+
 ## 目次
 - [If文](#If文)
 - [メソッドの定義](#メソッドの定義)
