@@ -7,6 +7,11 @@
 - [ブロック](#ブロック)
 - [each文](#each文)
 - [map文](#map文)
+- [select文](#map文)
+- [reject文](#map文)
+- [find文](#map文)
+- [inject文](#map文)
+- [ブロックの簡略化](#map文)
 
 ---
 ---
@@ -61,4 +66,43 @@ end
 end
 ```
 > エイリアスメソッドはcllect
+<a href="#start-of-content">⬆️</a>
+
+## ◇select文
+> 評価が真の要素を配列で返す
+```ruby
+オブジェクト.select do |ブロック引数|
+   処理
+end
+```
+> エイリアスメソッドはfind_all
+<a href="#start-of-content">⬆️</a>
+
+## ◇reject文
+> 評価が偽の要素を配列で返す
+```ruby
+オブジェクト.reject do |ブロック引数|
+   処理
+end
+```
+<a href="#start-of-content">⬆️</a>
+
+## ◇find文
+> 評価が真の最初の要素を返す
+```ruby
+オブジェクト.find do |ブロック引数|
+   処理
+end
+```
+> エイリアスメソッドはdetect
+<a href="#start-of-content">⬆️</a>
+
+## ◇inject文
+> たたみ込み
+```ruby
+オブジェクト.inject(たたみ込み変数の初期値) do |たたみ込み変数, ブロック引数|
+   処理
+end
+```
+> エイリアスメソッドはreduce
 <a href="#start-of-content">⬆️</a>
