@@ -7,11 +7,11 @@
 - [ブロック](#ブロック)
 - [each文](#each文)
 - [map文](#map文)
-- [select文](#map文)
-- [reject文](#map文)
-- [find文](#map文)
-- [inject文](#map文)
-- [ブロックの簡略化](#map文)
+- [select文](#select文)
+- [reject文](#reject文)
+- [find文](#find文)
+- [inject文](#inject文)
+- [ブロックの簡略化](#ブロックの簡略化)
 
 ---
 ---
@@ -98,11 +98,21 @@ end
 <a href="#start-of-content">⬆️</a>
 
 ## ◇inject文
-> たたみ込み
+> たたみ込み(平行移動の)演算をした結果を返す
 ```ruby
 オブジェクト.inject(たたみ込み変数の初期値) do |たたみ込み変数, ブロック引数|
    処理
 end
 ```
 > エイリアスメソッドはreduce
+<a href="#start-of-content">⬆️</a>
+
+## ◇ブロックの簡略化
+> 簡略化には条件あり
+```ruby
+オブジェクト.メソッド(&:処理メソッド)
+```
+> 条件1 ブロック引数が1個だけ  
+> 条件2 処理メソッドに引数がない  
+> 条件3 処理メソッドを一つ呼びだす以外の処理がない
 <a href="#start-of-content">⬆️</a>
