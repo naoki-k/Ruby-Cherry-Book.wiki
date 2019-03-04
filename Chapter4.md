@@ -34,6 +34,8 @@ array.delete_at(index)
    処理
 end
 ```
+> ブロック引数は省略可
+> ブロック内変数のスコープはブロック内
 <a href="#start-of-content">⬆️</a>
 
 ## ◇each文
