@@ -1,5 +1,7 @@
 # 備忘録 『プロを目指す人のためのRuby入門』Chapter3
 
+[⬅️　Home](https://github.com/naoki-k/Ruby-Cherry-Book/wiki/)
+
 ## 目次
 - [ファイルの読み込み](#ファイルの読み込み)
 - [相対パスと絶対パス](#相対パスと絶対パス)
