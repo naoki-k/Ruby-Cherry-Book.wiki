@@ -4,6 +4,7 @@
 - [配列](#配列)
 - [ブロック](#ブロック)
 - [each文](#each文)
+- [map文（collect）](#map文（collect）)
 
 ---
 ---
@@ -48,4 +49,7 @@ array.each do |ブロック引数|
    処理
 end
 ```
+<a href="#start-of-content">⬆️</a>
+
+## ◇map文（collect）
 <a href="#start-of-content">⬆️</a>
