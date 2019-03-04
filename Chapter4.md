@@ -4,7 +4,7 @@
 - [配列](#配列)
 - [ブロック](#ブロック)
 - [each文](#each文)
-- [map文（collect）](#map文（collect）)
+- [map文](#map文)
 
 ---
 ---
@@ -45,11 +45,18 @@ end
 ## ◇each文
 > 要素を一つずつ取り出す
 ```ruby
-array.each do |ブロック引数|
+オブジェクト.each do |ブロック引数|
    処理
 end
 ```
 <a href="#start-of-content">⬆️</a>
 
-## ◇map文（collect）
+## ◇map文
+> 評価した結果を配列で返す
+```ruby
+オブジェクト.each do |ブロック引数|
+   処理
+end
+```
+> エイリアスメソッドはcllect
 <a href="#start-of-content">⬆️</a>
