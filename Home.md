@@ -4,7 +4,6 @@
 
 ## TOC
 
-* [Home](https://github.com/naoki-k/Ruby-Cherry-Book/wiki/)
 * [Chapter1](https://github.com/naoki-k/Ruby-Cherry-Book/wiki/Chapter1)
 * [Chapter2](https://github.com/naoki-k/Ruby-Cherry-Book/wiki/Chapter2)
 * [Chapter3](https://github.com/naoki-k/Ruby-Cherry-Book/wiki/Chapter3)
