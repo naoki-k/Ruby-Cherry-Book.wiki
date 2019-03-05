@@ -12,6 +12,9 @@
 - [find文](#find文)
 - [inject文](#inject文)
 - [ブロックの簡略化](#ブロックの簡略化)
+### Range
+- [Rangeの宣言](#Rangeの宣言)
+- [Rangeの用法](#Rangeの用法)
 
 ---
 ---
@@ -115,4 +118,51 @@ end
 > 条件1 ブロック引数が1個だけ  
 > 条件2 処理メソッドに引数がない  
 > 条件3 処理メソッドを一つ呼びだす以外の処理がない
+<a href="#start-of-content">⬆️</a>
+
+## ◇Rangeの宣言
+> Rangeオブジェクトの作成
+```ruby
+最初の値..最後の値 (最後の値を含む)
+最初の値...最後の値 (最後の値を含まない)
+```
+<a href="#start-of-content">⬆️</a>
+
+## ◇Rangeの用法
+> 配列の要素を抜き出す
+```ruby
+array[range] # => [indexがrangeの範囲の要素]
+```
+
+> 範囲の条件演算
+```ruby
+range.include?(x) # => xがrangeの範囲内ならtrue
+```
+
+> case文
+```ruby
+case オブジェクト
+when range1
+when range2
+else
+end
+```
+
+> 配列の作成
+```ruby
+(1..5).to_a
+```
+```ruby
+# スプラット展開
+[*1..5]
+```
+
+> 繰り返し処理
+```ruby
+(1..5).each { |ブロック引数| 処理 }
+```
+```ruby
+# stepメソッドで間隔を変更
+(1..5).step(2) { |ブロック引数| 処理 }
+```
 <a href="#start-of-content">⬆️</a>
