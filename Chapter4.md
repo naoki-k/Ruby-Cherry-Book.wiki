@@ -15,6 +15,13 @@
 ### Range
 - [Rangeの宣言](#Rangeの宣言)
 - [Rangeの用法](#Rangeの用法)
+### Arrayを詳しく
+- [要素の取得](#要素の取得)
+- [要素の追加](#要素の追加)
+- [要素の削除](#要素の削除)
+- [集合の結合](#集合の結合)
+- [集合の演算](#集合の演算)
+- [Setクラス](#Setクラス)
 
 ---
 ---
@@ -161,8 +168,80 @@ end
 ```ruby
 (1..5).each { |ブロック引数| 処理 }
 ```
+> stepメソッドで間隔を変更
 ```ruby
-# stepメソッドで間隔を変更
 (1..5).step(2) { |ブロック引数| 処理 }
+```
+<a href="#start-of-content">⬆️</a>
+
+## ◇要素の取得
+> 要素を範囲で抜き出し
+> 値を与えると抜き出し範囲を一つの値に変更できる
+```ruby
+array[index,取得する長さ]
+```
+> 負の添え字
+```ruby
+array[-1] # => 最後の要素を取得
+array[-2] # => 最後から二番目の取得
+```
+> last
+```ruby
+array.last # => 最後の要素を取得
+array.last(2) # => 最後から二番目の取得
+```
+> first
+```ruby
+array.first # => 最初の要素を取得
+array.first(2) # => 最初から二番目の取得
+```
+<a href="#start-of-content">⬆️</a>
+
+## ◇要素の追加
+```ruby
+array << 値
+array.push(値1,値2..)
+```
+<a href="#start-of-content">⬆️</a>
+
+## ◇要素の削除
+> 値が値１の要素を削除
+```ruby
+array.delete(値1)
+```
+<a href="#start-of-content">⬆️</a>
+
+## ◇集合の結合
+> 引数の配列を取り込む
+> 破壊的なメソッド
+```ruby
+array1.concat(array2)
+```
+> 二つの配列を結合した新しい配列を作成
+```ruby
+array1 + array2
+```
+<a href="#start-of-content">⬆️</a>
+
+## ◇集合の演算
+> 和集合
+```ruby
+array1 | array2
+```
+> 差集合
+```ruby
+array1 - array2
+```
+> 積集合
+```ruby
+array1 & array2
+```
+<a href="#start-of-content">⬆️</a>
+
+## ◇Setクラス
+> 配列演算に特化したクラス
+```ruby
+require 'set'
+set = Set.new([値1,値2...])
 ```
 <a href="#start-of-content">⬆️</a>
