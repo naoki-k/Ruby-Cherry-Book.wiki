@@ -22,6 +22,8 @@
 - [集合の結合](#集合の結合)
 - [集合の演算](#集合の演算)
 - [Setクラス](#Setクラス)
+- [多重代入](#多重代入)
+- [配列要素](#配列要素)
 
 ---
 ---
@@ -243,5 +245,27 @@ array1 & array2
 ```ruby
 require 'set'
 set = Set.new([値1,値2...])
+```
+<a href="#start-of-content">⬆️</a>
+
+## ◇多重代入
+```ruby
+a, b = 1,2,3
+b # => 2
+```
+```ruby
+a, *b = 1,2,3
+b # => [2,3]
+```
+<a href="#start-of-content">⬆️</a>
+
+## ◇配列要素
+> splat展開
+```ruby
+array1 = [1]
+array2 = [2,3]
+
+array1.push(array2) # => [1,[2,3]]
+array1.push(*array2) # => [1,2,3]
 ```
 <a href="#start-of-content">⬆️</a>
