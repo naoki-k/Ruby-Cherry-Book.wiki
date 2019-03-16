@@ -24,7 +24,19 @@
 - [Setクラス](#Setクラス)
 - [多重代入](#多重代入)
 - [配列要素](#配列要素)
-
+### blockを詳しく
+- [インデックスの取得](#インデックスの取得)
+- [複数のブロック引数](#複数のブロック引数)
+- [ブロックローカル変数](#ブロックローカル変数)
+### 繰り返しを詳しく
+- [times](#times)
+- [upto(downto)](#upto0downto)
+- [step](#step)
+- [while(until)](#while0until)
+- [for](#for)
+- [loop](#loop)
+- [break,next,redo](#break0next0redo)
+- [throw,catch](#throw0catch)
 ---
 ---
 
@@ -267,5 +279,118 @@ array2 = [2,3]
 
 array1.push(array2) # => [1,[2,3]]
 array1.push(*array2) # => [1,2,3]
+```
+<a href="#start-of-content">⬆️</a>
+
+## ◇インデックスの取得
+
+```ruby
+オブジェクト.メソッド.with_index { |ブロック引数, index| }
+```
+<a href="#start-of-content">⬆️</a>
+
+## ◇複数のブロック引数
+> 配列を要素とするコレクションを使う
+
+```ruby
+correction = [
+[arg1, arg2],
+[arg1, arg2],
+[arg1, arg2],
+]
+
+correction.メソッド { |arg1, arg2| }
+
+```
+<a href="#start-of-content">⬆️</a>
+
+## ◇ブロックローカル変数
+> ブロック内のローカル変数を作成
+
+```ruby
+correction.メソッド { |arg; val| }
+```
+<a href="#start-of-content">⬆️</a>
+
+## ◇times
+> n回の繰り返し
+
+```ruby
+n.times { |n| }
+```
+<a href="#start-of-content">⬆️</a>
+
+## ◇upto0downto
+> nからmまで　(n<m)
+
+```ruby
+n.upto(m) { |n| }
+```
+
+> mからnまで　(n<m)
+
+```ruby
+m.downto(n) { |m| }
+```
+<a href="#start-of-content">⬆️</a>
+
+## ◇step
+> step刻みで増減
+
+```ruby
+n.step(m,step) { |n| }
+
+```
+<a href="#start-of-content">⬆️</a>
+
+## ◇while0until
+
+```ruby
+while 条件式 (真であれば実行)
+  処理
+end
+```
+```ruby
+until 条件式 (偽であれば実行)
+  処理
+end
+```
+<a href="#start-of-content">⬆️</a>
+
+## ◇for
+
+```ruby
+for 変数 in 配列やハッシュ
+  処理
+end
+```
+<a href="#start-of-content">⬆️</a>
+
+## ◇loop
+> breakで抜け出す
+
+```ruby
+loop do
+  処理
+end 
+```
+<a href="#start-of-content">⬆️</a>
+
+## ◇break0next0redo
+> break 繰り返し文の外に抜ける
+> next 今回の繰り返し処理をスキップ
+> redo 今回の繰り返し処理をやり直し
+
+<a href="#start-of-content">⬆️</a>
+
+## ◇throw0catch
+> 複数の繰り返し文の外に抜け出す
+> 同じタグのthrowでcatch文の外に出る
+
+```ruby
+catch タグ do
+  繰り返し処理など
+  throw タグ
+end
 ```
 <a href="#start-of-content">⬆️</a>
