@@ -3,3 +3,4 @@
 * [[Chapter2]] [:pencil:](https://github.com/naoki-k/Ruby-Cherry-Book/wiki/Chapter2/_edit)
 * [[Chapter3]] [:pencil:](https://github.com/naoki-k/Ruby-Cherry-Book/wiki/Chapter3/_edit)
 * [[Chapter4]] [:pencil:](https://github.com/naoki-k/Ruby-Cherry-Book/wiki/Chapter4/_edit)
+* [[Chapter5]] [:pencil:](https://github.com/naoki-k/Ruby-Cherry-Book/wiki/Chapter5/_edit)
