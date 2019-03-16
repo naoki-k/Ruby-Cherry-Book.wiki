@@ -189,7 +189,7 @@ end
 <a href="#start-of-content">⬆️</a>
 
 ## ◇要素の取得
-> 要素を範囲で抜き出し
+> 要素を範囲で抜き出し  
 > 値を与えると抜き出し範囲を一つの値に変更できる
 ```ruby
 array[index,取得する長さ]
@@ -227,6 +227,7 @@ array.delete(値1)
 
 ## ◇集合の結合
 > 引数の配列を取り込む
+
 > 破壊的なメソッド
 ```ruby
 array1.concat(array2)
@@ -377,14 +378,14 @@ end
 <a href="#start-of-content">⬆️</a>
 
 ## ◇break0next0redo
-> break 繰り返し文の外に抜ける
-> next 今回の繰り返し処理をスキップ
-> redo 今回の繰り返し処理をやり直し
+> break 繰り返し文の外に抜ける  
+> next 今回の繰り返し処理をスキップ  
+> redo 今回の繰り返し処理をやり直し  
 
 <a href="#start-of-content">⬆️</a>
 
 ## ◇throw0catch
-> 複数の繰り返し文の外に抜け出す
+> 複数の繰り返し文の外に抜け出す  
 > 同じタグのthrowでcatch文の外に出る
 
 ```ruby
