@@ -6,6 +6,8 @@
 - [ハッシュ](#ハッシュ)
 - [シンボル](#シンボル)
 - [メソッドのキーワード引数](#メソッドのキーワード引数)
+- [keys,values](#keys0values)
+- [has_key?(key?,include?,member?)](#has_key?)
 
 ---
 ---
@@ -45,5 +47,23 @@
 def メソッド名(キーワード: デフォルト値)
   処理
 end
+```
+<a href="#start-of-content">⬆️</a>
+
+## ◇keys0values
+> キーや値を配列で返す
+
+```ruby
+hash.keys
+hash.values
+```
+<a href="#start-of-content">⬆️</a>
+
+## ◇has_key?
+> エイリアスメソッド key?,include?,member?
+> 指定されたキーが存在するかを返す
+
+```ruby
+hash.has_key?(キー)
 ```
 <a href="#start-of-content">⬆️</a>
