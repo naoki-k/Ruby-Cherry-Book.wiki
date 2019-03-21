@@ -1,6 +1,7 @@
 # 備忘録 『プロを目指す人のためのRuby入門』
 
-![チェリー本](https://github.com/naoki-k/Ruby-Cherry-Book/blob/picture/picture/ruby-cherry-book.jpg)
+
+<img src="https://github.com/naoki-k/Ruby-Cherry-Book/blob/picture/picture/ruby-cherry-book.jpg" width="300">
 
 ## TOC
 
