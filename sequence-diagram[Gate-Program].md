@@ -1,0 +1,1 @@
+![Gate Program](https://github.com/naoki-k/Ruby-Cherry-Book/blob/picture/picture/Gate%20Program.png)
